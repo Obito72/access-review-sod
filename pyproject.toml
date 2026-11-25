@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "access-review-sod"
+version = "1.0.0"
+description = "Access review and segregation-of-duties analyzer for Microsoft Entra ID and AWS IAM"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+accessreview = "accessreview.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

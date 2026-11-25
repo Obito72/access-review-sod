@@ -1,0 +1,521 @@
+{
+  "UserDetailList": [
+    {
+      "Path": "/",
+      "UserName": "ava.thompson",
+      "UserId": "AIDAB590CC351E4A522F8",
+      "Arn": "arn:aws:iam::123456789012:user/ava.thompson",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Platform-Admins"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "ava.thompson@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "IT"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "ethan.brooks",
+      "UserId": "AIDAA285BA5EC73E50B0B",
+      "Arn": "arn:aws:iam::123456789012:user/ethan.brooks",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Platform-Admins"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "ethan.brooks@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "IT"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "james.wilson",
+      "UserId": "AIDA2AC46B1CF78854D3B",
+      "Arn": "arn:aws:iam::123456789012:user/james.wilson",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "james.wilson@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "hannah.kim",
+      "UserId": "AIDA1E145BA386C454069",
+      "Arn": "arn:aws:iam::123456789012:user/hannah.kim",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers",
+        "Prod-Deployers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "employeeId",
+          "Value": "E1019"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "oliver.grant",
+      "UserId": "AIDA2869DB014EE051548",
+      "Arn": "arn:aws:iam::123456789012:user/oliver.grant",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers",
+        "Prod-Deployers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "oliver.grant@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "isla.morgan",
+      "UserId": "AIDA89FCE0F6EF82565E9",
+      "Arn": "arn:aws:iam::123456789012:user/isla.morgan",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers",
+        "Prod-Deployers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "isla.morgan@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "leo.zhang",
+      "UserId": "AIDA5C8FBB0CF59053919",
+      "Arn": "arn:aws:iam::123456789012:user/leo.zhang",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "leo.zhang@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "zoe.adams",
+      "UserId": "AIDA57A14289E28E5EA5A",
+      "Arn": "arn:aws:iam::123456789012:user/zoe.adams",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "zoe.adams@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "ryan.cole",
+      "UserId": "AIDAC1755220215351858",
+      "Arn": "arn:aws:iam::123456789012:user/ryan.cole",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": []
+    },
+    {
+      "Path": "/",
+      "UserName": "sam.taylor",
+      "UserId": "AIDA0E5BA913370D5D74B",
+      "Arn": "arn:aws:iam::123456789012:user/sam.taylor",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "sam.taylor@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "kai.mendes",
+      "UserId": "AIDA28BD822250E35BC4A",
+      "Arn": "arn:aws:iam::123456789012:user/kai.mendes",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "kai.mendes@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "ella.wright",
+      "UserId": "AIDA33F1808EDA7058559",
+      "Arn": "arn:aws:iam::123456789012:user/ella.wright",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "ella.wright@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "max.huber",
+      "UserId": "AIDA55E26065713C5C64A",
+      "Arn": "arn:aws:iam::123456789012:user/max.huber",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Developers"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "max.huber@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Engineering"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "jack.murphy",
+      "UserId": "AIDA27CD3F1F32925E388",
+      "Arn": "arn:aws:iam::123456789012:user/jack.murphy",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Auditors"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "jack.murphy@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Security"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "ruby.evans",
+      "UserId": "AIDA131F6B5DCA6958BE9",
+      "Arn": "arn:aws:iam::123456789012:user/ruby.evans",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Auditors"
+      ],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "IAMFullAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/IAMFullAccess"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "ruby.evans@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Security"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "omar.haddad",
+      "UserId": "AIDA1AF8F43E07A357BEB",
+      "Arn": "arn:aws:iam::123456789012:user/omar.haddad",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Auditors"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "omar.haddad@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Security"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "david.cho",
+      "UserId": "AIDA9604F9FCE5DF54C4A",
+      "Arn": "arn:aws:iam::123456789012:user/david.cho",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "david.cho@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "Sales"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "paul.reed",
+      "UserId": "AIDA1F3D2D5859CA57A3A",
+      "Arn": "arn:aws:iam::123456789012:user/paul.reed",
+      "CreateDate": "2024-12-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [
+        "Analytics-ReadOnly"
+      ],
+      "AttachedManagedPolicies": [],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "paul.reed@contoso.com"
+        },
+        {
+          "Key": "department",
+          "Value": "HR"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "UserName": "svc-legacy-backup",
+      "UserId": "AIDA4C7B5F88C0365F1BB",
+      "Arn": "arn:aws:iam::123456789012:user/svc-legacy-backup",
+      "CreateDate": "2023-01-31T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AmazonS3FullAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AmazonS3FullAccess"
+        }
+      ],
+      "Tags": []
+    },
+    {
+      "Path": "/",
+      "UserName": "contractor-tmp",
+      "UserId": "AIDA1AF70466936655DBA",
+      "Arn": "arn:aws:iam::123456789012:user/contractor-tmp",
+      "CreateDate": "2026-03-16T09:04:00+00:00",
+      "UserPolicyList": [],
+      "GroupList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "PowerUserAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/PowerUserAccess"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "email",
+          "Value": "a.kowalski@vendorx.example"
+        },
+        {
+          "Key": "owner",
+          "Value": "unknown"
+        }
+      ]
+    }
+  ],
+  "GroupDetailList": [
+    {
+      "Path": "/",
+      "GroupName": "Developers",
+      "GroupId": "AGPAD796E6AB09B253FDA",
+      "Arn": "arn:aws:iam::123456789012:group/Developers",
+      "CreateDate": "2022-10-23T09:04:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "DeveloperAccess",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/DeveloperAccess"
+        },
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "GroupName": "Prod-Deployers",
+      "GroupId": "AGPA2290FD5A694D509C9",
+      "Arn": "arn:aws:iam::123456789012:group/Prod-Deployers",
+      "CreateDate": "2022-10-23T09:04:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ProdDeploy",
+          "PolicyArn": "arn:aws:iam::123456789012:policy/ProdDeploy"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "GroupName": "Platform-Admins",
+      "GroupId": "AGPAE8644228AF915ED39",
+      "Arn": "arn:aws:iam::123456789012:group/Platform-Admins",
+      "CreateDate": "2022-10-23T09:04:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "AdministratorAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "GroupName": "Auditors",
+      "GroupId": "AGPABD6C7B60C64455D7B",
+      "Arn": "arn:aws:iam::123456789012:group/Auditors",
+      "CreateDate": "2022-10-23T09:04:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "SecurityAudit",
+          "PolicyArn": "arn:aws:iam::aws:policy/SecurityAudit"
+        },
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        }
+      ]
+    },
+    {
+      "Path": "/",
+      "GroupName": "Analytics-ReadOnly",
+      "GroupId": "AGPAC9032D1E5F0A5A17B",
+      "Arn": "arn:aws:iam::123456789012:group/Analytics-ReadOnly",
+      "CreateDate": "2022-10-23T09:04:00+00:00",
+      "GroupPolicyList": [],
+      "AttachedManagedPolicies": [
+        {
+          "PolicyName": "ReadOnlyAccess",
+          "PolicyArn": "arn:aws:iam::aws:policy/ReadOnlyAccess"
+        }
+      ]
+    }
+  ],
+  "RoleDetailList": [],
+  "Policies": []
+}

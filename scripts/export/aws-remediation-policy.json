@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AccessReviewRemediationUsers",
+      "Effect": "Allow",
+      "Action": [
+        "iam:DetachUserPolicy",
+        "iam:DeleteUserPolicy",
+        "iam:DeleteLoginProfile",
+        "iam:ListAccessKeys",
+        "iam:UpdateAccessKey"
+      ],
+      "Resource": "arn:aws:iam::*:user/*"
+    },
+    {
+      "Sid": "AccessReviewRemediationGroups",
+      "Effect": "Allow",
+      "Action": "iam:RemoveUserFromGroup",
+      "Resource": "arn:aws:iam::*:group/*"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": "Approved risk acceptances. A matching finding is still reported but does not drive a REVOKE recommendation. Every exception needs an approver and an expiry date; expired exceptions are ignored and reported.",
+  "exceptions": [
+    {
+      "id": "EXC-2026-014",
+      "rule": "SOD-001",
+      "identity": "priya.nair@contoso.com",
+      "entitlement": "*",
+      "approved_by": "daniel.reyes@contoso.com",
+      "reason": "Small AP team. Compensating control: SAP dual release for payments over 10,000 and monthly vendor-change review by Internal Audit.",
+      "expires": "2027-03-31"
+    },
+    {
+      "id": "EXC-2026-009",
+      "rule": "SOD-001",
+      "identity": "lena.vogel@contoso.com",
+      "entitlement": "*",
+      "approved_by": "daniel.reyes@contoso.com",
+      "reason": "Cover during quarter-end close.",
+      "expires": "2026-10-31"
+    }
+  ]
+}

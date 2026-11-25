@@ -1,0 +1,43 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Sample data is up to date with the generator
+        shell: bash
+        run: |
+          python scripts/generate_sample_data.py --out /tmp/sample
+          diff -r --strip-trailing-cr /tmp/sample data/sample
+
+      - name: Validate rule file
+        run: python -m accessreview rules
+        env:
+          PYTHONPATH: src
+
+      - name: Unit and end-to-end tests
+        run: python -m unittest discover -s tests -t tests -v
+
+      - name: Demo (50 identities, full approval cycle)
+        run: python scripts/demo.py
+
+      - name: Upload demo campaign
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-campaign
+          path: reports/demo/

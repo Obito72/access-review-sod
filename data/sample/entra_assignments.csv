@@ -1,0 +1,147 @@
+userPrincipalName,assignmentType,resourceId,resourceName,assignmentId,assignedVia,assignmentState
+olivia.hart@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+olivia.hart@contoso.com,group,a2ce0c11-935d-57eb-ac4f-e1d87eaa5c4c,SG-Executive,,direct,active
+daniel.reyes@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+daniel.reyes@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+daniel.reyes@contoso.com,group,6f9057d8-8ef7-5efe-970c-f2ff6c559ec9,SG-Finance-Payroll,,direct,active
+daniel.reyes@contoso.com,appRole,463f1e93-425d-52eb-90e8-0e4b93e407f6,SAP ERP/GL.Reporting,e0d74857-cd9c-590b-b243-67b6d5b6f8b4,direct,active
+priya.nair@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+priya.nair@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+priya.nair@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+priya.nair@contoso.com,appRole,9173d0cb-7cb8-5710-af85-4246cd60b654,SAP ERP/AP.Vendor.Maintain,7d5bf931-9311-5be6-9548-52b02d608940,direct,active
+priya.nair@contoso.com,appRole,ec7ff2ae-d5ea-5263-b96b-b98284be3079,SAP ERP/AP.Payment.Approve,3075a3b3-fb57-5a42-8a2d-302191ae0941,direct,active
+tom.becker@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+tom.becker@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+tom.becker@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+tom.becker@contoso.com,appRole,9173d0cb-7cb8-5710-af85-4246cd60b654,SAP ERP/AP.Vendor.Maintain,d23b95dd-119c-58d6-a78a-7b19b63762e4,direct,active
+lena.vogel@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+lena.vogel@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+lena.vogel@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+lena.vogel@contoso.com,appRole,9173d0cb-7cb8-5710-af85-4246cd60b654,SAP ERP/AP.Vendor.Maintain,a25376b2-e13f-58e9-a034-a437e7a38e36,direct,active
+lena.vogel@contoso.com,appRole,ec7ff2ae-d5ea-5263-b96b-b98284be3079,SAP ERP/AP.Payment.Approve,fcfb4090-cfe1-5ace-80fd-ba42cc34b9de,direct,active
+marcus.webb@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+marcus.webb@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+marcus.webb@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+marcus.webb@contoso.com,appRole,9173d0cb-7cb8-5710-af85-4246cd60b654,SAP ERP/AP.Vendor.Maintain,9ef3a297-e030-5a8f-8675-36ae52d8141b,direct,active
+ahmed.khan@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ahmed.khan@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+ahmed.khan@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+ahmed.khan@contoso.com,appRole,ec7ff2ae-d5ea-5263-b96b-b98284be3079,SAP ERP/AP.Payment.Approve,575ad825-af7d-5a65-b662-3ba114618d59,direct,active
+grace.liu@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+grace.liu@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+grace.liu@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+grace.liu@contoso.com,group,6f9057d8-8ef7-5efe-970c-f2ff6c559ec9,SG-Finance-Payroll,,direct,active
+grace.liu@contoso.com,appRole,ec7ff2ae-d5ea-5263-b96b-b98284be3079,SAP ERP/AP.Payment.Approve,2eccc62e-ea94-508a-adf0-444a802fe09e,direct,active
+noah.fischer@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+noah.fischer@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+noah.fischer@contoso.com,appRole,463f1e93-425d-52eb-90e8-0e4b93e407f6,SAP ERP/GL.Reporting,54ac8190-695b-5e4f-8f45-8c2a30fbe190,direct,active
+emma.rossi@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+emma.rossi@contoso.com,group,03993309-37a0-5460-a790-2bae35932f33,SG-Finance,,direct,active
+emma.rossi@contoso.com,appRole,463f1e93-425d-52eb-90e8-0e4b93e407f6,SAP ERP/GL.Reporting,acf05e45-fcb9-5f19-b0e8-ea42feac079e,direct,active
+raj.patel@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+raj.patel@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+raj.patel@contoso.com,directoryRole,62e90394-69f5-4237-9190-012177145e10,Global Administrator,6524b3ff-f7e1-55d0-aa4d-3c84964234be,direct,permanent
+chloe.martin@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+chloe.martin@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+chloe.martin@contoso.com,directoryRole,62e90394-69f5-4237-9190-012177145e10,Global Administrator,c37ef5c1-4dc9-54d3-a456-9abe92b1e212,direct,eligible
+ben.okafor@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ben.okafor@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+ben.okafor@contoso.com,directoryRole,fe930be7-5e62-47db-91af-98c3a49a38b1,User Administrator,73b2fe25-edfd-5120-b4f8-6aa607080f16,direct,permanent
+mia.jensen@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+mia.jensen@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+mia.jensen@contoso.com,directoryRole,729827e3-9c14-49f7-bb1b-9608f156bbb8,Helpdesk Administrator,bb852823-ce21-5b1c-b30b-7b16e8911bcc,direct,permanent
+lucas.silva@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+lucas.silva@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+lucas.silva@contoso.com,directoryRole,729827e3-9c14-49f7-bb1b-9608f156bbb8,Helpdesk Administrator,4a7a683f-4315-5db9-b637-56afac9d1ecd,direct,permanent
+ava.thompson@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ava.thompson@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+ethan.brooks@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ethan.brooks@contoso.com,group,fcb0022f-1cf3-5421-ac4b-1502a2baae89,SG-IT,,direct,active
+james.wilson@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+james.wilson@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+james.wilson@contoso.com,group,69c3060b-2ddf-5413-89aa-4ae990adae04,SG-CAB-Approvers,,direct,active
+hannah.kim@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+hannah.kim@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+hannah.kim@contoso.com,group,69c3060b-2ddf-5413-89aa-4ae990adae04,SG-CAB-Approvers,,direct,active
+oliver.grant@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+oliver.grant@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+isla.morgan@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+isla.morgan@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+leo.zhang@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+leo.zhang@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+zoe.adams@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+zoe.adams@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+ryan.cole@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ryan.cole@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+sam.taylor@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+sam.taylor@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+kai.mendes@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+kai.mendes@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+kai.mendes@contoso.com,group,edc08b83-4813-5527-93df-b5d14376edce,SG-HR-Confidential,,direct,active
+ella.wright@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ella.wright@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+max.huber@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+max.huber@contoso.com,group,c4823a44-c28c-5976-b938-305653354fea,SG-Engineering,,direct,active
+fatima.ali@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+fatima.ali@contoso.com,group,e90bf360-cb8e-564f-809b-72b9f9243320,SG-Security,,direct,active
+fatima.ali@contoso.com,directoryRole,194ae4cb-b126-40b2-bd5b-6091b380977d,Security Administrator,4257a7ad-c988-5c01-9d50-77e5438d13b7,direct,permanent
+jack.murphy@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+jack.murphy@contoso.com,group,e90bf360-cb8e-564f-809b-72b9f9243320,SG-Security,,direct,active
+jack.murphy@contoso.com,directoryRole,5d6b6bb7-de71-4623-b4af-96380a352509,Security Reader,b494d0c6-a4e1-5ba3-8343-11e0871a0d55,direct,permanent
+ruby.evans@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+ruby.evans@contoso.com,group,e90bf360-cb8e-564f-809b-72b9f9243320,SG-Security,,direct,active
+ruby.evans@contoso.com,directoryRole,5d6b6bb7-de71-4623-b4af-96380a352509,Security Reader,3a295888-7d51-5041-afac-8452a98664c8,direct,permanent
+omar.haddad@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+omar.haddad@contoso.com,group,e90bf360-cb8e-564f-809b-72b9f9243320,SG-Security,,direct,active
+omar.haddad@contoso.com,directoryRole,194ae4cb-b126-40b2-bd5b-6091b380977d,Security Administrator,285dc454-ec8d-56a5-a385-e8ff8f4850f7,direct,permanent
+laura.bennett@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+laura.bennett@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+laura.bennett@contoso.com,appRole,cf1da530-31d2-5908-ab38-69748780d3fa,Salesforce/Sales Manager,0ad769ac-1173-538e-9f3c-589879316fde,direct,active
+david.cho@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+david.cho@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+david.cho@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,a70f40f1-1b98-5267-a3a9-9eaabe2a8a56,direct,active
+maya.singh@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+maya.singh@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+maya.singh@contoso.com,group,92b0f47c-18b9-5c76-9fb4-c50cca7c982d,SG-Finance-AP,,direct,active
+maya.singh@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,c03fbfa3-0bc7-5f5f-b69b-a183d07901a1,direct,active
+peter.novak@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+peter.novak@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+peter.novak@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,bcaf59fd-175b-5681-84a4-3f9e3a68d6f7,direct,active
+julia.santos@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+julia.santos@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+julia.santos@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,dd950707-84e9-5d63-a006-bb04d183d0cf,direct,active
+alex.romero@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+alex.romero@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+alex.romero@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,85baf9a5-ba04-5295-b878-96e0a795ee0e,direct,active
+kate.dunn@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+kate.dunn@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+kate.dunn@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,d3cd5a3c-02dc-5da7-9850-89b7076bebef,direct,active
+kate.dunn@contoso.com,appRole,cf1da530-31d2-5908-ab38-69748780d3fa,Salesforce/Sales Manager,af4b18cf-a80a-5fe1-9cef-423f8c0ee7fe,direct,active
+victor.lang@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+victor.lang@contoso.com,group,98e0f6e6-da8c-597b-a247-8b091b538338,SG-Sales,,direct,active
+victor.lang@contoso.com,appRole,2e8c9d6f-5d14-5701-8990-73726be4e80d,Salesforce/Sales User,6a1875b8-77ba-5472-b49f-8e6beb34dc9c,direct,active
+sarah.cohen@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+sarah.cohen@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+sarah.cohen@contoso.com,group,edc08b83-4813-5527-93df-b5d14376edce,SG-HR-Confidential,,direct,active
+sarah.cohen@contoso.com,appRole,6f87955f-fda2-5052-8f67-c2e9f8301f58,Workday/HR.Admin,25496da5-f329-5cf5-bce6-c52b3b506025,direct,active
+tina.brown@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+tina.brown@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+tina.brown@contoso.com,group,edc08b83-4813-5527-93df-b5d14376edce,SG-HR-Confidential,,direct,active
+tina.brown@contoso.com,appRole,6f87955f-fda2-5052-8f67-c2e9f8301f58,Workday/HR.Admin,1cce0e83-de41-52e7-aa73-7c34fe2c9565,direct,active
+felix.wagner@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+felix.wagner@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+felix.wagner@contoso.com,directoryRole,fe930be7-5e62-47db-91af-98c3a49a38b1,User Administrator,048558b3-f5e3-5e66-96a6-9e8cd4b6d744,direct,permanent
+felix.wagner@contoso.com,appRole,7800f9f3-48ef-5f8a-91c3-6e744cb49f5d,Workday/HR.User,b79599f3-8a51-58cf-9952-b53e6d4df5ee,direct,active
+amy.clark@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+amy.clark@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+amy.clark@contoso.com,group,edc08b83-4813-5527-93df-b5d14376edce,SG-HR-Confidential,,direct,active
+amy.clark@contoso.com,appRole,7800f9f3-48ef-5f8a-91c3-6e744cb49f5d,Workday/HR.User,0c50a1af-9e62-5226-8309-c30c54be9d55,direct,active
+paul.reed@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+paul.reed@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+paul.reed@contoso.com,group,edc08b83-4813-5527-93df-b5d14376edce,SG-HR-Confidential,,direct,active
+paul.reed@contoso.com,appRole,6f87955f-fda2-5052-8f67-c2e9f8301f58,Workday/HR.Admin,2b6bace2-f123-5811-afad-7ba834c171d2,direct,active
+george.hall@contoso.com,group,13405410-319d-585c-b450-ff0fa484d1ba,SG-All-Staff,,direct,active
+george.hall@contoso.com,group,069dd4a0-1eac-5223-9b8a-66f3489be32c,SG-HR,,direct,active
+george.hall@contoso.com,appRole,7800f9f3-48ef-5f8a-91c3-6e744cb49f5d,Workday/HR.User,ea3fdc65-886a-5e7a-b472-f00037d8f89b,direct,active
+jordan.miller_partnerco.com#EXT#@contoso.onmicrosoft.com,directoryRole,9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3,Application Administrator,381da912-2e96-5d1c-bafc-f5f0a3dd51b0,direct,permanent
+sakura.ito_auditfirm.com#EXT#@contoso.onmicrosoft.com,group,6f9057d8-8ef7-5efe-970c-f2ff6c559ec9,SG-Finance-Payroll,,direct,active

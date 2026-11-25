@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "description": "What each entitlement means. 'match' is a glob on <system>:<type>:<name>. Capabilities are what SoD rules compare. AWS groups inherit the metadata of the policies attached to them.",
+  "entries": [
+    { "match": "entra:group:SG-All-Staff", "birthright": true, "description": "Every employee" },
+
+    { "match": "entra:group:SG-Finance-Payroll", "sensitive": true, "description": "Payroll data (PII, salaries)" },
+    { "match": "entra:group:SG-HR-Confidential", "sensitive": true, "description": "Employee relations case files" },
+    { "match": "entra:group:SG-Finance-AP", "description": "Accounts payable shared mailbox and files" },
+    { "match": "entra:group:SG-CAB-Approvers", "capabilities": ["change-approve"], "description": "Change Advisory Board approvers" },
+
+    { "match": "entra:appRole:SAP ERP/AP.Vendor.Maintain", "capabilities": ["vendor-create"], "description": "Create and edit vendor master data" },
+    { "match": "entra:appRole:SAP ERP/AP.Payment.Approve", "capabilities": ["payment-approve"], "description": "Release payment runs" },
+    { "match": "entra:appRole:SAP ERP/GL.Reporting", "description": "General ledger reporting" },
+    { "match": "entra:appRole:Workday/HR.Admin", "sensitive": true, "description": "Full worker records" },
+
+    { "match": "entra:directoryRole:Global Administrator", "privileged": true, "tier": 0, "capabilities": ["directory-admin", "grant-access"] },
+    { "match": "entra:directoryRole:Privileged Role Administrator", "privileged": true, "tier": 0, "capabilities": ["grant-access"] },
+    { "match": "entra:directoryRole:Privileged Authentication Administrator", "privileged": true, "tier": 0 },
+    { "match": "entra:directoryRole:User Administrator", "privileged": true, "tier": 1, "capabilities": ["grant-access"] },
+    { "match": "entra:directoryRole:Groups Administrator", "privileged": true, "tier": 1, "capabilities": ["grant-access"] },
+    { "match": "entra:directoryRole:Application Administrator", "privileged": true, "tier": 1, "capabilities": ["grant-access"] },
+    { "match": "entra:directoryRole:Cloud Application Administrator", "privileged": true, "tier": 1, "capabilities": ["grant-access"] },
+    { "match": "entra:directoryRole:Security Administrator", "privileged": true, "tier": 1 },
+    { "match": "entra:directoryRole:Exchange Administrator", "privileged": true, "tier": 1 },
+    { "match": "entra:directoryRole:Helpdesk Administrator", "privileged": true, "tier": 2 },
+    { "match": "entra:directoryRole:Security Reader", "capabilities": ["audit-review"] },
+    { "match": "entra:directoryRole:Global Reader", "capabilities": ["audit-review"] },
+    { "match": "entra:directoryRole:Reports Reader", "capabilities": ["audit-review"] },
+
+    { "match": "aws:policy:AdministratorAccess", "privileged": true, "tier": 0, "capabilities": ["cloud-admin", "grant-access", "prod-deploy"] },
+    { "match": "aws:policy:IAMFullAccess", "privileged": true, "tier": 0, "capabilities": ["grant-access"] },
+    { "match": "aws:policy:PowerUserAccess", "privileged": true, "tier": 1, "capabilities": ["prod-deploy"] },
+    { "match": "aws:policy:AmazonS3FullAccess", "privileged": true, "tier": 2, "description": "Read/write/delete on every bucket" },
+    { "match": "aws:policy:ProdDeploy", "capabilities": ["prod-deploy"], "description": "Customer-managed: CodeDeploy/ECS deploy to prod" },
+    { "match": "aws:policy:SecurityAudit", "capabilities": ["audit-review"] },
+    { "match": "aws:inlinePolicy:*admin*", "privileged": true, "tier": 1 }
+  ]
+}

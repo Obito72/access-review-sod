@@ -1,0 +1,6 @@
+{
+  "fallback_reviewer": "iam-governance@contoso.com",
+  "approvers": ["grc.lead@contoso.com", "fatima.ali@contoso.com"],
+  "approval_valid_hours": 72,
+  "aws_correlation": ["tag:email", "tag:employeeId", "username"]
+}

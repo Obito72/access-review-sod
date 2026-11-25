@@ -1,0 +1,27 @@
+# Campaign output (contains personal data and decisions)
+reports/
+# Real exports never belong in git (data/sample is fictional)
+data/prod/
+data/*/
+!data/sample/
+*.prod.csv
+# Credentials
+secrets/
+*.pfx
+*.pem
+*.key
+.env
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

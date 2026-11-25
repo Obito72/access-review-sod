@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "description": "Access review rule set. Thresholds live in params; 'effect' decides whether a finding drives a REVOKE recommendation or is a flag the reviewer must act on while keeping the access.",
+  "rules": [
+    {
+      "id": "DORM-001",
+      "name": "Dormant Entra ID account",
+      "category": "dormant",
+      "type": "entra_inactive",
+      "severity": "high",
+      "effect": "revoke",
+      "params": { "days": 90 },
+      "description": "Enabled account with no interactive or non-interactive sign-in in the last 90 days, or never signed in and older than 90 days."
+    },
+    {
+      "id": "DORM-002",
+      "name": "Unused AWS console password",
+      "category": "dormant",
+      "type": "aws_console_inactive",
+      "severity": "medium",
+      "effect": "revoke",
+      "params": { "days": 90 },
+      "description": "IAM user has a console password that has not been used in 90 days."
+    },
+    {
+      "id": "DORM-003",
+      "name": "Unused AWS access key",
+      "category": "dormant",
+      "type": "aws_key_inactive",
+      "severity": "high",
+      "effect": "revoke",
+      "params": { "days": 90 },
+      "description": "Active access key not used in 90 days, or never used and created more than 90 days ago. Long-lived unused keys are a common breach path."
+    },
+    {
+      "id": "PRIV-001",
+      "name": "Privileged access outside IT and Security",
+      "category": "excess-privilege",
+      "type": "privileged_outside_departments",
+      "severity": "high",
+      "effect": "revoke",
+      "params": { "allowed_departments": ["IT", "Security"] },
+      "description": "Members outside the departments that operate the platforms hold admin-level roles or policies."
+    },
+    {
+      "id": "PRIV-002",
+      "name": "Standing tier-0 directory role",
+      "category": "excess-privilege",
+      "type": "standing_privileged_role",
+      "severity": "high",
+      "effect": "flag",
+      "params": { "max_tier": 0 },
+      "remediation": "Convert to a PIM-eligible assignment with approval and time limit",
+      "description": "Tier-0 Entra role (e.g. Global Administrator) assigned permanently instead of eligible through PIM."
+    },
+    {
+      "id": "PRIV-003",
+      "name": "Privileged AWS policy attached directly to a user",
+      "category": "excess-privilege",
+      "type": "aws_direct_privileged_policy",
+      "severity": "high",
+      "effect": "revoke",
+      "description": "Admin-level managed or inline policy attached to an IAM user rather than granted through a reviewed group or role."
+    },
+    {
+      "id": "PRIV-004",
+      "name": "Privileged access without MFA",
+      "category": "excess-privilege",
+      "type": "privileged_without_mfa",
+      "severity": "critical",
+      "effect": "flag",
+      "remediation": "Register MFA within 7 days or the access is revoked",
+      "description": "Privileged Entra access with no MFA method registered, or privileged AWS access with a console password and no MFA device."
+    },
+    {
+      "id": "PRIV-005",
+      "name": "Access uncommon for the peer group",
+      "category": "excess-privilege",
+      "type": "peer_outlier",
+      "severity": "medium",
+      "effect": "revoke",
+      "params": { "max_peer_share": 0.15, "min_peer_group_size": 5, "include_privileged": false },
+      "description": "Business access held by fewer than 15% of the person's department (departments of 5+ active members). Privileged access is covered by PRIV-001..004."
+    },
+    {
+      "id": "PRIV-006",
+      "name": "Guest with privileged or sensitive access",
+      "category": "excess-privilege",
+      "type": "guest_privileged",
+      "severity": "high",
+      "effect": "revoke",
+      "description": "External (B2B guest) account holds an admin role or access marked sensitive in the catalog."
+    },
+    {
+      "id": "LIFE-001",
+      "name": "Leaver with residual access",
+      "category": "lifecycle",
+      "type": "disabled_with_access",
+      "severity": "critical",
+      "effect": "revoke",
+      "description": "Entra account is disabled (leaver) but group memberships, roles or AWS credentials remain. AWS keys keep working after the Entra account is disabled."
+    },
+    {
+      "id": "LIFE-002",
+      "name": "Orphaned AWS IAM user",
+      "category": "lifecycle",
+      "type": "orphan_account",
+      "severity": "high",
+      "effect": "revoke",
+      "description": "IAM user cannot be correlated to any Entra identity (by email tag, employeeId tag or user name), so it has no accountable owner."
+    },
+    {
+      "id": "LIFE-003",
+      "name": "No valid manager to certify access",
+      "category": "lifecycle",
+      "type": "missing_manager",
+      "severity": "low",
+      "effect": "flag",
+      "remediation": "Fix the manager attribute in HR; reviewed by IAM governance meanwhile",
+      "description": "Manager is empty, unknown or disabled. The review is routed to the fallback reviewer."
+    },
+    {
+      "id": "SOD-001",
+      "name": "Create vendor and approve payment",
+      "category": "sod",
+      "type": "sod",
+      "severity": "critical",
+      "effect": "revoke",
+      "params": { "left": ["vendor-create"], "right": ["payment-approve"], "revoke_side": "auto" },
+      "description": "One person can set up a vendor and release payment to it (procure-to-pay fraud)."
+    },
+    {
+      "id": "SOD-002",
+      "name": "Deploy to production and approve changes",
+      "category": "sod",
+      "type": "sod",
+      "severity": "high",
+      "effect": "revoke",
+      "params": { "left": ["prod-deploy"], "right": ["change-approve"], "revoke_side": "auto" },
+      "description": "One person can approve their own change and deploy it to production."
+    },
+    {
+      "id": "SOD-003",
+      "name": "Grant access and audit access",
+      "category": "sod",
+      "type": "sod",
+      "severity": "high",
+      "effect": "revoke",
+      "params": { "left": ["grant-access"], "right": ["audit-review"], "revoke_side": "left" },
+      "description": "One person can grant permissions and is also responsible for auditing them."
+    }
+  ]
+}
